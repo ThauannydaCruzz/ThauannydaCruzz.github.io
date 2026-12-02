@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thauanny da Cruz — Portfólio de Produto</title>
+<meta name="description" content="Portfólio de produto de Thauanny da Cruz Oliveira: VetBook, FitMind AI, CUIDA, VIGIA e outros projetos, do problema ao resultado.">
+<meta property="og:title" content="Thauanny da Cruz — Portfólio de Produto">
+<meta property="og:description" content="Produtos que construí do problema ao resultado: discovery, protótipo, regra de negócio e código.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236B4EFF'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3Et%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F4FF}
+a{color:#1B1830}a:hover{color:#6B4EFF}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(-3deg)}}
+@keyframes up{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes drift{0%,100%{translate:0 0;scale:1}50%{translate:-18px 14px;scale:1.08}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,214,163,.6)}100%{box-shadow:0 0 0 12px rgba(61,214,163,0)}}
+@keyframes shine{from{background-position:0% 50%}to{background-position:200% 50%}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+.fl{animation:floaty 6s ease-in-out infinite}.blob{animation:drift 10s ease-in-out infinite}.pulse{animation:pulse 1.8s infinite}
+.tilt{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}.tilt:hover{transform:perspective(900px) rotateX(4deg) rotateY(-5deg) translateY(-6px);box-shadow:24px 34px 60px rgba(27,24,48,.18)}
+.sway{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}.sway:hover{transform:rotate(-2deg) translateY(-6px)}
+.swing{transition:transform .5s cubic-bezier(.3,1.6,.5,1)}.swing:hover{transform:rotate(2.5deg) scale(1.03)}
+.spin .num{transition:rotate .7s cubic-bezier(.3,1.4,.5,1),background .3s}.spin:hover .num{rotate:360deg;background:#FFD86B!important;color:#1B1830!important}
+.ink{transition:background .35s,color .35s}.ink:hover{background:#1B1830!important;color:#fff}.ink:hover div{color:#fff!important}
+.glow{transition:box-shadow .3s}.glow:hover{box-shadow:inset 0 0 0 3px #6B4EFF}
+.slide{transition:transform .35s,box-shadow .35s}.slide:hover{transform:translateX(12px);box-shadow:-8px 0 0 #6B4EFF}
+.jelly:hover{animation:jelly .6s}@keyframes jelly{0%,100%{scale:1 1}30%{scale:1.15 .85}50%{scale:.92 1.08}70%{scale:1.04 .96}}
+.hc{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}.hc:hover{transform:rotate(0deg) scale(1.06)!important;z-index:5}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px) scale(1.02)}
+.chip{transition:transform .3s cubic-bezier(.2,.7,.2,1)}.chip:hover{transform:rotate(0deg)!important}
+.shine{background:linear-gradient(90deg,currentColor 0%,#FF8A65 25%,currentColor 50%,#FF8A65 75%,currentColor 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 6s linear infinite}
+@keyframes inL{from{opacity:0;translate:-80px 0;rotate:-4deg}to{opacity:1;translate:0 0;rotate:0deg}}
+@keyframes inR{from{opacity:0;translate:80px 0;rotate:4deg}to{opacity:1;translate:0 0;rotate:0deg}}
+@keyframes pop{0%{opacity:0;scale:.6}70%{opacity:1;scale:1.06}100%{opacity:1;scale:1}}
+@keyframes blur{from{opacity:0;filter:blur(14px);scale:1.08}to{opacity:1;filter:blur(0);scale:1}}
+@keyframes words{0%,20%{translate:0 0}25%,45%{translate:0 -25%}50%,70%{translate:0 -50%}75%,95%{translate:0 -75%}100%{translate:0 0}}
+@keyframes wig{0%,100%{rotate:0deg}25%{rotate:-14deg}50%{rotate:12deg}75%{rotate:-6deg}}
+@keyframes gshift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes orb{0%,100%{translate:0 0}33%{translate:60px -40px}66%{translate:-40px 50px}}
+.words{display:inline-block;height:1.25em;overflow:hidden;vertical-align:bottom}.words>span{display:flex;flex-direction:column;animation:words 8s cubic-bezier(.7,0,.3,1) infinite}
+.tilt:hover .wig{animation:wig .7s ease}
+.nl{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;padding-bottom:3px;transition:background-size .35s}.nl:hover{background-size:100% 2px}
+.grad{background:linear-gradient(120deg,#1B1830,#3B2A99,#1B1830,#6B4EFF);background-size:300% 300%;animation:gshift 14s ease infinite}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:orb 18s ease-in-out infinite;pointer-events:none;z-index:0}
+@supports (animation-timeline: view()){.rv,.rvL,.rvR,.rvP,.rvB{animation-timeline:view();animation-range:entry 0% entry 55%;animation-fill-mode:both;animation-timing-function:linear}.rv{animation-name:up}.rvL{animation-name:inL}.rvR{animation-name:inR}.rvP{animation-name:pop}.rvB{animation-name:blur}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="background: #F6F4FF; color: #1B1830; font-family: Inter, system-ui, sans-serif; min-height: 100vh; overflow-x: hidden">
+
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px">
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 28px 0">
+<div style="display: flex; align-items: center; gap: 12px">
+<div style="width: 40px; height: 40px; border-radius: 12px; background: #6B4EFF; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px">t</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px">Thauanny da Cruz Oliveira</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 16px; font-weight: 500; text-align: justify">
+<a class="nl" href="#produtos" style="text-decoration: none">Produtos</a>
+<a class="nl" href="#processo" style="text-decoration: none">Processo</a>
+<a class="nl" href="#kit" style="text-decoration: none">Kit</a>
+<a class="nl" href="#changelog" style="text-decoration: none">Trajetória</a>
+<a class="btn" href="#contato" style="text-decoration: none; background: #1B1830; color: #fff; padding: 13px 20px; border-radius: 999px">Vamos conversar</a>
+</div>
+</nav>
+
+<section style="position: relative; display: flex; flex-wrap: wrap; gap: 64px; padding: 64px 0 88px; align-items: center">
+<div class="orb" style="width: 380px; height: 380px; background: #B9A8FF; left: -120px; top: 20px"></div>
+<div class="orb" style="width: 320px; height: 320px; background: #FFC2AE; right: 10%; top: -60px; animation-delay: -6s"></div>
+<div class="orb" style="width: 300px; height: 300px; background: #A8F0D2; left: 35%; bottom: -80px; animation-delay: -12s"></div>
+<div class="in" style="position: relative; z-index: 1; flex: 999 1 560px; min-width: 0">
+<div style="display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #E2DCF7; padding: 6px 16px 6px 6px; border-radius: 999px; font-size: 15px; font-weight: 500; box-shadow: 0 2px 10px rgba(75,50,214,0.08)">
+<span style="background: #3DD6A3; color: #0B3B2C; font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px">PRODUCT + DEV</span>
+Gestão de produtos digitais com a mão no código
+</div>
+<h1 class="in d1" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(52px, 7.4vw, 112px); line-height: 0.92; letter-spacing: -0.05em; margin: 32px 0 0">Ninguém quer a furadeira. <span class="shine" style="color: #6B4EFF">Todos querem o furo.</span></h1>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6A6484; margin-top: 14px">inspirado em Theodore Levitt, Harvard Business School</div>
+<p class="in d2" style="font-size: 20px; line-height: 1.6; color: #4A4562; max-width: 600px; margin: 30px 0 0">Eu construo produtos a partir do que as pessoas realmente precisam, não do que é mais fácil de entregar. Entendo o problema, desenho a experiência e escrevo o código. Funcionalidade é o meio. Resultado é o fim.</p>
+<div class="in d3" style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px">
+<a class="btn" href="#produtos" style="text-decoration: none; background: #6B4EFF; color: #fff; padding: 18px 28px; border-radius: 16px; font-weight: 600; font-size: 17px; box-shadow: 0 12px 28px rgba(107,78,255,0.32)">Ver os produtos</a>
+<a class="btn" href="#contato" style="text-decoration: none; background: #fff; border: 1px solid #E2DCF7; padding: 18px 28px; border-radius: 16px; font-weight: 600; font-size: 17px">Falar comigo</a>
+</div>
+<div class="in d3" style="margin-top: 30px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px; font-weight: 700; display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><span style="color: #6A6484; font-weight: 500">Do</span><span class="words" style="color: #6B4EFF"><span><span>discovery</span><span>protótipo</span><span>código</span><span>lançamento</span></span></span><span style="color: #6A6484; font-weight: 500">ao resultado.</span></div>
+</div>
+
+<div class="in d2" style="z-index: 1; flex: 1 1 420px; min-width: 0; position: relative; height: 480px">
+<div class="fl hc" style="animation-delay: 0s; position: absolute; left: 0; top: 0; width: 52%; height: 210px; background: #FF8A65; border-radius: 28px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; transform: rotate(-4deg); box-shadow: 0 24px 50px rgba(27,24,48,0.16)">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #1B1830">01 · PET CARE</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.04em; color: #1B1830; line-height: 0.95">VetBook</span>
+</div>
+<div class="fl hc" style="animation-delay: -1.5s; position: absolute; right: 0; top: 30px; width: 50%; height: 200px; background: #3DD6A3; border-radius: 28px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; transform: rotate(5deg); box-shadow: 0 24px 50px rgba(27,24,48,0.16)">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #0B2A20">02 · BEM-ESTAR</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.04em; color: #0B2A20; line-height: 0.95">FitMind AI</span>
+</div>
+<div class="fl hc" style="animation-delay: -3s; position: absolute; left: 6%; bottom: 10px; width: 50%; height: 200px; background: #0D1530; border-radius: 28px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; transform: rotate(3deg); box-shadow: 0 24px 50px rgba(27,24,48,0.25)">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8FE8FF">03 · ACESSO</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.04em; color: #2BD9FF; line-height: 0.95">CUIDA</span>
+</div>
+<div class="fl hc" style="animation-delay: -4.5s; position: absolute; right: 2%; bottom: 0; width: 46%; height: 190px; background: #6B4EFF; border-radius: 28px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; transform: rotate(-3deg); box-shadow: 0 24px 50px rgba(27,24,48,0.2)">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #E4DEFF">04 · AGENDAMENTO</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.04em; color: #FFFFFF; line-height: 0.95">VIGIA</span>
+</div>
+<div style="position: absolute; left: 38%; top: 196px; background: #fff; border-radius: 999px; padding: 11px 18px; font-size: 14px; font-weight: 600; display: flex; gap: 8px; align-items: center; box-shadow: 0 10px 24px rgba(27,24,48,0.14); white-space: nowrap"><span class="pulse" style="width: 10px; height: 10px; border-radius: 50%; background: #3DD6A3"></span>do papel ao produto</div>
+</div>
+</section>
+
+</div>
+
+<div style="background: #1B1830; color: #F6F4FF; padding: 22px 0; overflow: hidden; transform: rotate(-1.2deg); margin: 0 -20px">
+<div style="display: flex; gap: 44px; width: max-content; animation: mq 36s linear infinite; font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700">
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Discovery<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Problema antes da solução<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">MVP<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">User story<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Roadmap<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Prototipação<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Critério de aceite<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Hipótese<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Experimento<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Release<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Feedback do usuário<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Resultado, não output<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Discovery<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Problema antes da solução<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">MVP<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">User story<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Roadmap<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Prototipação<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Critério de aceite<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Hipótese<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Experimento<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Release<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Feedback do usuário<span style="color: #FFD86B">✦</span></span>
+
+<span style="display: flex; align-items: center; gap: 44px; white-space: nowrap">Resultado, não output<span style="color: #FFD86B">✦</span></span>
+
+</div>
+</div>
+
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px">
+
+<section id="produtos" style="padding: 112px 0 80px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #6B4EFF; margin-bottom: 14px">// PRODUTOS</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.04em; line-height: 0.98; margin: 0; max-width: 760px">O valor está no que é usado, não no que é construído.</h2>
+<div style="font-size: 17px; line-height: 1.5; color: #6A6484; max-width: 340px">Cada projeto começou com a mesma pergunta: o que está difícil hoje para quem usa?</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 24px; margin-top: 52px">
+
+<article class="tilt rvL" style="background: #FFFFFF; border-radius: 32px; overflow: hidden; border: 1px solid #E8E3FA; display: flex; flex-direction: column">
+<div style="background: #FF8A65; color: #1B1830; height: 300px; position: relative; overflow: hidden; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<div class="blob" style="position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; border-radius: 50%; background: #FFB199"></div>
+<div class="blob" style="animation-delay: -5s; position: absolute; right: -50px; bottom: -120px; width: 200px; height: 200px; border-radius: 40px; transform: rotate(18deg); background: #FFD86B"></div>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; background: rgba(255,255,255,0.55); padding: 7px 14px; border-radius: 999px">01 · PET CARE</span>
+<div class="wig" style="width: 84px; height: 84px; border-radius: 24px; background: #FFFFFF; color: #B8401E; display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 30px rgba(0,0,0,0.12)">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="10" r="2"></circle><circle cx="9.5" cy="5.5" r="2"></circle><circle cx="14.5" cy="5.5" r="2"></circle><circle cx="18.5" cy="10" r="2"></circle><path d="M12 12c-3 0-6 4-6 6.5 0 1.5 1.2 2.5 2.7 2.5 1.2 0 2.1-.8 3.3-.8s2.1.8 3.3.8c1.5 0 2.7-1 2.7-2.5C18 16 15 12 12 12z"></path></svg>
+
+
+
+</div>
+</div>
+<div style="position: relative">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(56px, 6vw, 84px); line-height: 0.9; letter-spacing: -0.05em">VetBook</div>
+<div style="font-size: 17px; font-weight: 500; margin-top: 10px; opacity: 0.85">Menos papel, mais tempo para cuidar.</div>
+</div>
+</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">FLUTTER</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">ASP.NET CORE</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">POSTGRESQL</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">DDD</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4562">Muitas clínicas veterinárias ainda dependem de agendas de papel, mensagens soltas e fichas que se perdem. O VetBook reúne tutor, pet, veterinário e clínica em um único sistema, do cadastro do animal até a consulta.</p>
+<div style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">O QUE EU DESENVOLVI</div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Jornada do tutor: cadastro do pet e agendamento da consulta em poucos passos</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Agenda do veterinário com o status de cada atendimento</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Produto dividido por áreas de negócio para crescer sem perder estabilidade</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Acesso seguro para tutores, veterinários e administração</span></div>
+
+</div>
+<div style="background: #1B1830; color: #fff; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFD86B">IMPACTO</div>
+<div style="font-size: 17px; font-weight: 600; line-height: 1.45">A rotina da clínica sai do papel e cabe em um só lugar: menos ligações, menos retrabalho e mais tempo para o atendimento.</div>
+</div>
+</div>
+</article>
+
+<article class="tilt rvR" style="background: #FFFFFF; border-radius: 32px; overflow: hidden; border: 1px solid #E8E3FA; display: flex; flex-direction: column">
+<div style="background: #3DD6A3; color: #0B2A20; height: 300px; position: relative; overflow: hidden; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<div class="blob" style="position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; border-radius: 50%; background: #8FF0C9"></div>
+<div class="blob" style="animation-delay: -5s; position: absolute; right: -50px; bottom: -120px; width: 200px; height: 200px; border-radius: 40px; transform: rotate(18deg); background: #1FAE84"></div>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; background: rgba(255,255,255,0.55); padding: 7px 14px; border-radius: 999px">02 · BEM-ESTAR</span>
+<div class="wig" style="width: 84px; height: 84px; border-radius: 24px; background: #FFFFFF; color: #0B6B4C; display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 30px rgba(0,0,0,0.12)">
+
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"></path></svg>
+
+
+</div>
+</div>
+<div style="position: relative">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(56px, 6vw, 84px); line-height: 0.9; letter-spacing: -0.05em">FitMind AI</div>
+<div style="font-size: 17px; font-weight: 500; margin-top: 10px; opacity: 0.85">Você não precisa adivinhar se está evoluindo.</div>
+</div>
+</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">NEXT.JS</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">FASTAPI</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">POSTGRESQL</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">IA</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4562">Quem treina sozinho raramente sabe se está progredindo: a planilha guarda números, mas não conta a história. O FitMind transforma cada treino registrado em evolução visível, da frequência à carga, com uma IA que responde apenas com base nos dados reais de cada pessoa.</p>
+<div style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">O QUE EU DESENVOLVI</div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Roadmap em 10 fases, cada uma validada antes da próxima</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Onboarding com perfil e anamnese, guardando o histórico de mudanças</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Privacidade desde o início: a pessoa exporta ou apaga os próprios dados (LGPD)</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Regra de produto: nenhum dado fictício e nenhum botão sem função</span></div>
+
+</div>
+<div style="background: #1B1830; color: #fff; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFD86B">IMPACTO</div>
+<div style="font-size: 17px; font-weight: 600; line-height: 1.45">Decisões de treino baseadas em dados reais, não em achismo, com total controle da pessoa sobre as próprias informações.</div>
+</div>
+</div>
+</article>
+
+<article class="tilt rvL" style="background: #FFFFFF; border-radius: 32px; overflow: hidden; border: 1px solid #E8E3FA; display: flex; flex-direction: column">
+<div style="background: #0D1530; color: #EAF8FF; height: 300px; position: relative; overflow: hidden; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<div class="blob" style="position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; border-radius: 50%; background: #1D3A7A"></div>
+<div class="blob" style="animation-delay: -5s; position: absolute; right: -50px; bottom: -120px; width: 200px; height: 200px; border-radius: 40px; transform: rotate(18deg); background: #2BD9FF"></div>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; background: rgba(43,217,255,0.18); padding: 7px 14px; border-radius: 999px">03 · SAÚDE PÚBLICA</span>
+<div class="wig" style="width: 84px; height: 84px; border-radius: 24px; background: #2BD9FF; color: #0D1530; display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 30px rgba(0,0,0,0.12)">
+
+
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg>
+
+</div>
+</div>
+<div style="position: relative">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(56px, 6vw, 84px); line-height: 0.9; letter-spacing: -0.05em">CUIDA</div>
+<div style="font-size: 17px; font-weight: 500; margin-top: 10px; opacity: 0.85">Remédio no estoque precisa chegar ao paciente.</div>
+</div>
+</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">PARCERIA COM A PREFEITURA</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">SAÚDE PÚBLICA</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4562">Ter o medicamento no estoque não garante que ele chegue a quem precisa. O CUIDA (Consulta Unificada e Inteligente para Disponibilidade e Acesso) nasceu em parceria com a Secretaria Municipal de Saúde de Marília para fechar essa lacuna.</p>
+<div style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">O QUE EU DESENVOLVI</div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Imersão no problema junto com a Secretaria de Saúde</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Consulta unificada da disponibilidade de medicamentos</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Fluxo digital no lugar dos controles em papel</span></div>
+
+</div>
+<div style="background: #1B1830; color: #fff; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFD86B">IMPACTO</div>
+<div style="font-size: 17px; font-weight: 600; line-height: 1.45">Transparência sobre onde o medicamento está disponível e menos papelada entre o estoque e o paciente.</div>
+</div>
+</div>
+</article>
+
+<article class="tilt rvR" style="background: #FFFFFF; border-radius: 32px; overflow: hidden; border: 1px solid #E8E3FA; display: flex; flex-direction: column">
+<div style="background: #6B4EFF; color: #FFFFFF; height: 300px; position: relative; overflow: hidden; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<div class="blob" style="position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; border-radius: 50%; background: #8E78FF"></div>
+<div class="blob" style="animation-delay: -5s; position: absolute; right: -50px; bottom: -120px; width: 200px; height: 200px; border-radius: 40px; transform: rotate(18deg); background: #FFD86B"></div>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; background: rgba(255,255,255,0.2); padding: 7px 14px; border-radius: 999px">04 · SAÚDE PÚBLICA</span>
+<div class="wig" style="width: 84px; height: 84px; border-radius: 24px; background: #FFFFFF; color: #6B4EFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 30px rgba(0,0,0,0.12)">
+
+
+
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5"></circle><path d="M18 9.5c0 3-4 7-4 7s-4-4-4-7a4 4 0 0 1 8 0z"></path><circle cx="14" cy="9.5" r="1.3"></circle><path d="M8.5 19H14a2.5 2.5 0 0 0 0-5"></path></svg>
+</div>
+</div>
+<div style="position: relative">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(56px, 6vw, 84px); line-height: 0.9; letter-spacing: -0.05em">VIGIA</div>
+<div style="font-size: 17px; font-weight: 500; margin-top: 10px; opacity: 0.85">Quem mais precisa, vai primeiro.</div>
+</div>
+</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">REACT</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">TYPESCRIPT</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">TAILWIND</span><span style="background: #F4F2FB; padding: 6px 12px; border-radius: 999px">RECHARTS</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4562">Para quem depende de ambulância para fazer hemodiálise, perder o horário não é uma opção, e conseguir transporte significava enfrentar fila e telefone. O VIGIA permite que o próprio paciente faça o agendamento e organiza a fila por prioridade clínica.</p>
+<div style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">O QUE EU DESENVOLVI</div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Portal do paciente com agendamento avulso ou recorrente</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Fila priorizada por algoritmo: casos críticos primeiro, sem trabalho manual</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Painel do gestor com a ocupação da frota em tempo real</span></div>
+
+<div style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6B4EFF; margin-top: 8px"></span><span>Decisão final sempre humana: aprovação e ajuste manual da escala</span></div>
+
+</div>
+<div style="background: #1B1830; color: #fff; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFD86B">IMPACTO</div>
+<div style="font-size: 17px; font-weight: 600; line-height: 1.45">Pacientes em estado crítico deixam de disputar vaga por telefone, e a gestão passa a decidir com dados da frota em tempo real.</div>
+</div>
+</div>
+</article>
+
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 72px">
+<h3 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(30px, 3.2vw, 42px); letter-spacing: -0.03em; margin: 0">Outros projetos que tirei do papel</h3>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #6A6484">projetos acadêmicos e entregas na DSIN</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 24px">
+
+<div class="sway rvP" style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #1B1830; color: #F6F4FF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 260px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.75">DSIN · PAGAMENTOS</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em">Cartão de crédito com bandeira automática</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Menos erro justamente na hora de pagar.</div>
+<div style="font-size: 16px; line-height: 1.55; opacity: 0.9">Conduzi o discovery da nova tela de cadastro de cartão de crédito de um aplicativo: em vez de a pessoa informar a bandeira, o app passa a reconhecê-la pelo próprio número, avisa na hora quando o número é inválido e já contempla quem paga com o cartão de outra pessoa.</div>
+<div style="font-size: 15px; line-height: 1.5; font-weight: 600; border-top: 1px solid currentColor; padding-top: 12px; opacity: 0.95"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; opacity: 0.75">IMPACTO · </span>Menos etapas e menos cadastros com erro no momento mais sensível da jornada: o pagamento.</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; margin-top: auto; padding-top: 8px; opacity: 0.75">DISCOVERY · PROTÓTIPO · ESPECIFICAÇÃO</div>
+</div>
+
+<div class="sway rvP" style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #FFE8DF; color: #1B1830; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 260px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.75">MARKETPLACE UNIVERSITÁRIO</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em">UniEats</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Comida caseira, de estudante para estudante.</div>
+<div style="font-size: 16px; line-height: 1.55; opacity: 0.9">Um marketplace em que estudantes que cozinham vendem suas refeições para colegas que procuram uma opção acessível, prática e perto da faculdade.</div>
+<div style="font-size: 15px; line-height: 1.5; font-weight: 600; border-top: 1px solid currentColor; padding-top: 12px; opacity: 0.95"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; opacity: 0.75">IMPACTO · </span>Renda extra para quem cozinha e refeição de verdade para quem tem pouco tempo e pouco dinheiro.</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; margin-top: auto; padding-top: 8px; opacity: 0.75">PROJETO EM EQUIPE · ECONOMIA COLABORATIVA · IMPACTO SOCIAL</div>
+</div>
+
+<div class="sway rvP" style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #DDF8EE; color: #1B1830; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 260px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.75">PLN · ANÁLISE DE SENTIMENTO</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em">Sentio</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Reputação deixa de ser impressão e vira dado.</div>
+<div style="font-size: 16px; line-height: 1.55; opacity: 0.9">Coleta comentários sobre instituições financeiras em redes sociais e no Reclame Aqui e usa processamento de linguagem natural para classificar cada um como positivo, negativo ou neutro.</div>
+<div style="font-size: 15px; line-height: 1.5; font-weight: 600; border-top: 1px solid currentColor; padding-top: 12px; opacity: 0.95"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; opacity: 0.75">IMPACTO · </span>A empresa entende o que o público sente e sabe onde agir primeiro.</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; margin-top: auto; padding-top: 8px; opacity: 0.75">PYTHON · WEB SCRAPING · VADER · NLTK · TRANSFORMERS</div>
+</div>
+
+<div class="sway rvP" style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #1B1830; color: #F6F4FF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 260px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.75">SEGURANÇA DIGITAL</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em">Aegis Security</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Seu rosto é a senha.</div>
+<div style="font-size: 16px; line-height: 1.55; opacity: 0.9">Plataforma de segurança que autentica usuários por reconhecimento facial, oferece um chatbot para o primeiro atendimento e reúne o monitoramento em um só lugar.</div>
+<div style="font-size: 15px; line-height: 1.5; font-weight: 600; border-top: 1px solid currentColor; padding-top: 12px; opacity: 0.95"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; opacity: 0.75">IMPACTO · </span>Acesso mais seguro, sem senha para esquecer, e suporte disponível a qualquer hora.</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; margin-top: auto; padding-top: 8px; opacity: 0.75">PYTHON · OPENCV · FACE RECOGNITION · NUMPY</div>
+</div>
+
+<div class="sway rvP" style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; background: #E7E1FF; color: #1B1830; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px; min-height: 260px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.75">EDUCAÇÃO</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em">Análise de Dependência Linear</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Matemática que se vê.</div>
+<div style="font-size: 16px; line-height: 1.55; opacity: 0.9">O aluno informa uma matriz e a aplicação mostra, etapa por etapa, se os vetores são linearmente dependentes ou independentes. Desenvolvida em dupla para a disciplina de Álgebra Linear.</div>
+<div style="font-size: 15px; line-height: 1.5; font-weight: 600; border-top: 1px solid currentColor; padding-top: 12px; opacity: 0.95"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; opacity: 0.75">IMPACTO · </span>O aluno entende o porquê do resultado, e não apenas a resposta final.</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; margin-top: auto; padding-top: 8px; opacity: 0.75">PYTHON · FLASK · NUMPY · HTML</div>
+</div>
+
+</div>
+</section>
+
+<section style="padding: 24px 0 88px">
+<div style="background: #FFFFFF; border: 1px solid #E8E3FA; border-radius: 36px; padding: clamp(30px, 5vw, 60px); display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 320px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #6B4EFF; margin-bottom: 14px">// DO SUPORTE AO PRODUTO</div>
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(34px, 4vw, 54px); letter-spacing: -0.04em; line-height: 1; margin: 0">Antes de construir produto, eu atendi quem usa.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #4A4562; margin: 18px 0 0">No suporte da Tray, plataforma de e-commerce, eu estava na linha de frente: acompanhava lojistas em toda a jornada da loja virtual, da configuração às vendas, passando por marketplaces e integrações com grandes plataformas. Foi ali que aprendi o que nenhum curso ensina: onde um produto falha na vida real e quanto isso custa para quem depende dele.</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px">
+
+<div class="ink rvR" style="background: #E7E1FF; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em">A dor em primeira mão</div>
+<div style="font-size: 15px; line-height: 1.5; color: #4A4562">Cada chamado era um problema de produto contado pelo próprio usuário. Hoje é assim que eu começo um discovery: ouvindo quem sente a dor.</div>
+</div>
+
+<div class="ink rvR" style="background: #DDF8EE; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em">Integrações não são detalhe</div>
+<div style="font-size: 15px; line-height: 1.5; color: #4A4562">Vi de perto o impacto de uma integração que para de funcionar: venda perdida, cliente sem resposta e lojista sem saber o motivo. Por isso, penso em dependências e cenários de falha desde a especificação.</div>
+</div>
+
+<div class="ink rvR" style="background: #FFF3CC; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em">Ecossistema por dentro</div>
+<div style="font-size: 15px; line-height: 1.5; color: #4A4562">Entendo como produtos e pedidos circulam entre plataformas, o que me ajuda a desenhar soluções que se encaixam no que o cliente já usa.</div>
+</div>
+
+<div class="ink rvR" style="background: #FFE8DF; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em">Do chamado ao backlog</div>
+<div style="font-size: 15px; line-height: 1.5; color: #4A4562">Aprendi a separar o problema isolado do padrão que se repete. É esse padrão que merece virar melhoria no produto.</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="padding: 24px 0 88px">
+<div style="background: #6B4EFF; color: #fff; border-radius: 36px; padding: clamp(36px, 6vw, 80px); display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; justify-content: space-between">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(38px, 5.2vw, 76px); font-weight: 800; letter-spacing: -0.04em; line-height: 0.98; flex: 999 1 560px; min-width: 0">“Apaixone-se pelo problema, não pela solução.”</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #E4DEFF; flex: 1 1 220px; line-height: 1.5">— Uri Levine, cofundador do Waze</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 18px; margin-top: 18px">
+
+<figure class="swing rvB" style="margin: 0; background: #1B1830; color: #F6F4FF; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-height: 220px">
+<blockquote style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em">“Se você não tem vergonha da primeira versão do seu produto, lançou tarde demais.”</blockquote>
+<figcaption style="font-family: 'JetBrains Mono', monospace; font-size: 13px; opacity: 0.8">— Reid Hoffman, cofundador do LinkedIn</figcaption>
+</figure>
+
+<figure class="swing rvB" style="margin: 0; background: #FFD86B; color: #1B1830; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-height: 220px">
+<blockquote style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em">“Seja teimosa na visão e flexível nos detalhes.”</blockquote>
+<figcaption style="font-family: 'JetBrains Mono', monospace; font-size: 13px; opacity: 0.8">— Jeff Bezos</figcaption>
+</figure>
+
+<figure class="swing rvB" style="margin: 0; background: #FFFFFF; color: #1B1830; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-height: 220px">
+<blockquote style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em">“Precisamos de times de missionários, não de mercenários.”</blockquote>
+<figcaption style="font-family: 'JetBrains Mono', monospace; font-size: 13px; opacity: 0.8">— Marty Cagan, Inspired</figcaption>
+</figure>
+
+<figure class="swing rvB" style="margin: 0; background: #FFE8DF; color: #1B1830; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-height: 220px">
+<blockquote style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em">“Os melhores profissionais de produto são os que mais aprendem.”</blockquote>
+<figcaption style="font-family: 'JetBrains Mono', monospace; font-size: 13px; opacity: 0.8">— Melissa Perri, Product Institute</figcaption>
+</figure>
+
+</div>
+</section>
+
+<section id="processo" style="padding: 32px 0 88px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #6B4EFF; margin-bottom: 14px">// COMO EU TRABALHO</div>
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.04em; line-height: 0.98; margin: 0; max-width: 820px">Primeiro o problema certo. Depois a solução certa.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 52px">
+<div class="spin rvP" style="background: #FFFFFF; border-radius: 26px; padding: 30px; border: 1px solid #E8E3FA"><div class="num" style="width: 48px; height: 48px; border-radius: 14px; background: #E7E1FF; color: #4B32D6; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-weight: 500">01</div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; margin-top: 22px">Descobrir</div><div style="font-size: 16px; line-height: 1.6; color: #4A4562; margin-top: 10px">Converso com quem usa, coleto histórias e olho o que já existe antes de inventar.</div></div>
+<div class="spin rvP" style="background: #FFFFFF; border-radius: 26px; padding: 30px; border: 1px solid #E8E3FA"><div class="num" style="width: 48px; height: 48px; border-radius: 14px; background: #FFE8DF; color: #B8401E; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-weight: 500">02</div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; margin-top: 22px">Definir</div><div style="font-size: 16px; line-height: 1.6; color: #4A4562; margin-top: 10px">Separo fato de suposição e escolho o menor escopo que já gera valor.</div></div>
+<div class="spin rvP" style="background: #FFFFFF; border-radius: 26px; padding: 30px; border: 1px solid #E8E3FA"><div class="num" style="width: 48px; height: 48px; border-radius: 14px; background: #FFF3CC; color: #7A5A00; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-weight: 500">03</div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; margin-top: 22px">Construir</div><div style="font-size: 16px; line-height: 1.6; color: #4A4562; margin-top: 10px">Protótipo, regra de negócio e código, em ciclos curtos e validados.</div></div>
+<div class="spin rvP" style="background: #1B1830; color: #fff; border-radius: 26px; padding: 30px"><div class="num" style="width: 48px; height: 48px; border-radius: 14px; background: rgba(255,255,255,0.14); display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-weight: 500">04</div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; margin-top: 22px">Lançar e aprender</div><div style="font-size: 16px; line-height: 1.6; margin-top: 10px; color: #D7D2EE">Coloco o produto nas mãos de quem usa o quanto antes, observo e ajusto a próxima versão.</div></div>
+</div>
+</section>
+
+<section id="kit" style="padding: 32px 0 88px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #6B4EFF; margin-bottom: 14px">// KIT DE PRODUTO</div>
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.04em; line-height: 0.98; margin: 0">O que vai na minha mochila.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px">
+
+<div class="chip jelly" style="background: #E7E1FF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-2deg); border: 1px solid rgba(27,24,48,0.06)">Discovery</div>
+
+<div class="chip jelly" style="background: #FFE8DF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(1.5deg); border: 1px solid rgba(27,24,48,0.06)">User story</div>
+
+<div class="chip jelly" style="background: #FFF3CC; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-1deg); border: 1px solid rgba(27,24,48,0.06)">MVP</div>
+
+<div class="chip jelly" style="background: #DDF8EE; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(2deg); border: 1px solid rgba(27,24,48,0.06)">Roadmap</div>
+
+<div class="chip jelly" style="background: #FFFFFF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-1.5deg); border: 1px solid rgba(27,24,48,0.06)">Prototipação</div>
+
+<div class="chip jelly" style="background: #E7E1FF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(1deg); border: 1px solid rgba(27,24,48,0.06)">Priorização</div>
+
+<div class="chip jelly" style="background: #FFE8DF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-2deg); border: 1px solid rgba(27,24,48,0.06)">Critério de aceite</div>
+
+<div class="chip jelly" style="background: #FFF3CC; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(1.5deg); border: 1px solid rgba(27,24,48,0.06)">Regras de negócio</div>
+
+<div class="chip jelly" style="background: #DDF8EE; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-1deg); border: 1px solid rgba(27,24,48,0.06)">Acessibilidade (WCAG)</div>
+
+<div class="chip jelly" style="background: #FFFFFF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(2deg); border: 1px solid rgba(27,24,48,0.06)">Dados e Power BI</div>
+
+<div class="chip jelly" style="background: #E7E1FF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-1.5deg); border: 1px solid rgba(27,24,48,0.06)">IA generativa</div>
+
+<div class="chip jelly" style="background: #FFE8DF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(1.5deg); border: 1px solid rgba(27,24,48,0.06)">DDD e Clean Architecture</div>
+
+<div class="chip jelly" style="background: #FFF3CC; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-1deg); border: 1px solid rgba(27,24,48,0.06)">LGPD desde o início</div>
+
+<div class="chip jelly" style="background: #E7E1FF; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(-1deg); border: 1px solid rgba(27,24,48,0.06)">Marketplaces e integrações</div>
+
+<div class="chip jelly" style="background: #DDF8EE; color: #1B1830; padding: 16px 26px; border-radius: 999px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px; font-weight: 700; transform: rotate(1deg); border: 1px solid rgba(27,24,48,0.06)">Pitch</div>
+
+</div>
+</section>
+
+<section style="padding: 32px 0 88px">
+<div style="background: #FFFFFF; border: 1px solid #E8E3FA; border-radius: 36px; padding: clamp(30px, 5vw, 60px); display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 300px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #6B4EFF; margin-bottom: 14px">// SEMPRE EM BETA</div>
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(34px, 4vw, 54px); letter-spacing: -0.04em; line-height: 1; margin: 0">Aprendendo em ciclos curtos.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #4A4562; margin: 18px 0 0">Cada curso é um experimento: aprendo, aplico em um projeto e vejo o que funciona. Hoje, estudo acessibilidade, IA e dados. Falo inglês e espanhol em nível intermediário.</p>
+</div>
+<div style="flex: 999 1 540px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px">
+
+<div class="glow rv" style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-weight: 600; font-size: 16px; line-height: 1.35">Formação Acessibilidade em UX</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">ALURA · 2025</div>
+</div>
+
+<div class="glow rv" style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-weight: 600; font-size: 16px; line-height: 1.35">Acessibilidade em UX: desvendando a WCAG</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">ALURA · 2025</div>
+</div>
+
+<div class="glow rv" style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-weight: 600; font-size: 16px; line-height: 1.35">Handoff de acessibilidade</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">ALURA · 2025</div>
+</div>
+
+<div class="glow rv" style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-weight: 600; font-size: 16px; line-height: 1.35">Generative AI e LLMs Concepts</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">DATACAMP · 2025</div>
+</div>
+
+<div class="glow rv" style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-weight: 600; font-size: 16px; line-height: 1.35">Fundamentos da Inteligência Artificial</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">SENAI MARÍLIA · 2025</div>
+</div>
+
+<div class="glow rv" style="background: #F7F5FF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-weight: 600; font-size: 16px; line-height: 1.35">Microsoft Power BI</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6484">SENAI · SANTANDER OPEN ACADEMY</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="changelog" style="padding: 32px 0 88px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #6B4EFF; margin-bottom: 14px">// TRAJETÓRIA</div>
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.04em; line-height: 0.98; margin: 0">Minhas releases.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #4A4562; margin: 20px 0 0">Duas graduações, uma mesma direção: uma me ensina a construir, a outra a decidir o que vale a pena construir.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; margin-top: 28px">
+<div style="background: #1B1830; color: #fff; border-radius: 24px; padding: 24px 26px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFD86B">UNIMAR · GRADUAÇÃO</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05">Ciência da Computação</div>
+<div style="font-size: 15px; line-height: 1.55; color: #D7D2EE">A base técnica: arquitetura, dados, algoritmos e IA. É o que me permite conversar de igual para igual com o time de engenharia.</div>
+</div>
+<div style="background: #6B4EFF; color: #fff; border-radius: 24px; padding: 24px 26px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #E4DEFF">UNIMAR · GRADUAÇÃO</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05">Gestão de Tecnologia da Informação</div>
+<div style="font-size: 15px; line-height: 1.55; color: #EFEBFF">A visão de negócio: processos, prioridades e estratégia. É o que liga cada linha de código a um resultado.</div>
+</div>
+</div>
+</div>
+<div style="flex: 999 1 580px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+
+<div class="slide rvL" style="background: #fff; border: 1px solid #E8E3FA; border-radius: 22px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 14px; background: #F1EEFF; padding: 7px 14px; border-radius: 999px; font-weight: 500">v0.1</span>
+<div style="flex: 1 1 260px"><div style="font-weight: 600; font-size: 19px">Suporte · Tray</div><div style="font-size: 15px; color: #6A6484; margin-top: 4px">Primeiro contato com usuários reais e suas dores.</div></div>
+</div>
+
+<div class="slide rvL" style="background: #fff; border: 1px solid #E8E3FA; border-radius: 22px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 14px; background: #DDF8EE; padding: 7px 14px; border-radius: 999px; font-weight: 500">v1.0</span>
+<div style="flex: 1 1 260px"><div style="font-weight: 600; font-size: 19px">Estágio em Produtos · DSIN</div><div style="font-size: 15px; color: #6A6484; margin-top: 4px">Transformando necessidades em soluções que façam sentido para o usuário.</div></div>
+</div>
+
+</div>
+</section>
+
+<section id="contato" style="padding: 32px 0 96px">
+<div class="grad rvP" style="color: #fff; border-radius: 40px; padding: clamp(40px, 7vw, 96px); text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; background: rgba(255,255,255,0.12); padding: 7px 16px; border-radius: 999px; color: #FFD86B">BACKLOG ABERTO</div>
+<h2 class="rvB" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(44px, 6.4vw, 92px); letter-spacing: -0.05em; line-height: 0.94; margin: 0; max-width: 960px">Tem um problema que merece se tornar produto?</h2>
+<p style="font-size: 18px; color: #D7D2EE; margin: 0; max-width: 560px; line-height: 1.55">Entre em contato para conversarmos sobre produto, projetos ou oportunidades.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 8px">
+<a class="btn" href="mailto:thauannydacruzz@gmail.com" style="text-decoration: none; background: #6B4EFF; color: #fff; padding: 18px 28px; border-radius: 16px; font-weight: 600; font-size: 17px; display: inline-flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>E-mail</a>
+<a class="btn" href="https://www.linkedin.com/in/thauannydacruz/" style="text-decoration: none; background: rgba(255,255,255,0.1); color: #fff; padding: 18px 28px; border-radius: 16px; font-weight: 600; font-size: 17px; border: 1px solid rgba(255,255,255,0.3); display: inline-flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg>LinkedIn</a>
+<a class="btn" href="https://github.com/ThauannydaCruzz" style="text-decoration: none; background: rgba(255,255,255,0.1); color: #fff; padding: 18px 28px; border-radius: 16px; font-weight: 600; font-size: 17px; border: 1px solid rgba(255,255,255,0.3); display: inline-flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.5 2.5 5.5 2.8 5.5 2.8a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.2c0 4.6 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V21"></path></svg>GitHub</a>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 30px; font-size: 14px; color: #6A6484"><span>Thauanny da Cruz Oliveira · Marília, SP</span><span style="font-family: 'JetBrains Mono', monospace">build 2026.12 · feito com foco no usuário</span></div>
+</section>
+
+</div>
+</div>
+</body>
+</html>
